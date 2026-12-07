@@ -109,10 +109,15 @@ h2 {
   font-size: 32px;
 }
 
+/* Project thumbnail box: same 200px width as the publication thumbnails;
+   the height follows each image's own shape, so nothing is cropped. */
 .one {
-  width: 160px;
-  height: 160px;
+  width: 200px;
   position: relative;
+}
+
+.one > img {
+  display: block; /* no baseline gap under the image */
 }
 
 .two {
@@ -134,15 +139,18 @@ span.highlight {
   background-color: #ffffd0;
 }
 
-/* Hover swap: the first image (e.g. a GIF) is always shown and keeps playing;
-   the overlay (.hover-swap-top) fades in on top of it while hovered. */
+/* Hover swap: the first media (a looping video or GIF) is always shown and keeps
+   playing; the overlay (.hover-swap-top) fades in on top of it while hovered or
+   keyboard-focused. .hover-swap is a link to the full-size overlay image, which
+   is also how touch users reach it. */
 .hover-swap {
   position: relative;
-  display: block;
-  width: fit-content;
+  display: inline-block; /* shrink-wraps to the thumbnail in every browser */
+  vertical-align: top;   /* no baseline gap under the thumbnail */
 }
 
-.hover-swap > img {
+.hover-swap > img,
+.hover-swap > video {
   display: block;
 }
 
@@ -171,4 +179,30 @@ span.highlight {
 
 .hover-swap:hover .hover-swap-top {
   opacity: 1;
+}
+
+/* Separate rule: a browser that doesn't know :focus-visible drops only this. */
+.hover-swap:focus-visible .hover-swap-top {
+  opacity: 1;
+}
+
+/* Touch screens: :hover sticks after a tap, so don't use it. Tapping the
+   thumbnail follows the link to the full-size figure instead. */
+@media (hover: none) {
+  .hover-swap:hover .hover-swap-top {
+    opacity: 0;
+  }
+}
+
+/* Narrow screens: stack each thumbnail above its text, so fixed-width
+   thumbnails no longer squeeze the text column. */
+@media (max-width: 600px) {
+  .thumb-table > tbody > tr > td {
+    display: block;
+    width: auto !important;
+  }
+
+  .thumb-table > tbody > tr > td:first-child {
+    padding-bottom: 0 !important;
+  }
 }

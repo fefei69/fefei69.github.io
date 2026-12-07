@@ -77,17 +77,17 @@
               </td>
             </tr>
           </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <table class="thumb-table" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     
      <!-- VQ-WM paper -->
     <tr>
       <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="hover-swap">
-          <img src="images/play_episode2_CCCC_to_ABBC_10x.gif" width="200" alt="Robot solving Tower of Hanoi with the vector-quantized world model" loading="lazy" decoding="async">
-          <div class="hover-swap-top">
+        <a class="hover-swap" href="images/vqwm_motivation_fig.png">
+          <video src="images/vqwm_tower_of_hanoi.mp4" poster="images/vqwm_tower_of_hanoi_poster.jpg" width="200" height="200" autoplay muted loop playsinline aria-label="Robot solving Tower of Hanoi with the vector-quantized world model"></video>
+          <span class="hover-swap-top">
             <img src="images/vqwm_motivation_fig.png" alt="VQ-WM motivation figure: planning in a vector-quantized latent space with visual feedback control on a Tower of Hanoi task" loading="lazy" decoding="async">
-          </div>
-        </div>
+          </span>
+        </a>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <a href="https://arxiv.org/abs/2610.25600">
@@ -137,7 +137,7 @@
     <!-- ICRA 2025 paper -->
     <tr>
       <td style="padding:20px;width:25%;vertical-align:middle">
-					<img src="images/medic2.gif" width="180" alt="MEDiC autonomous surgical assistance demo" loading="lazy" decoding="async"> 
+					<img src="images/medic2.gif" width="200" alt="MEDiC autonomous surgical assistance demo" loading="lazy" decoding="async"> 
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <a href="https://arxiv.org/abs/2409.14287">
@@ -178,7 +178,7 @@
       </tr>
     </tbody></table>
       
-    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>   
+    <table class="thumb-table" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>   
       <!-- Projects -->
       <!-- Orientation Tracking -->
       <tr>
@@ -197,8 +197,8 @@
           <a href="https://github.com/fefei69/Orientation-Tracking-with-Queternion-Optimization">code</a>
           <p>
             Tracking camera orientation with IMU data. 
-            Formulated an optimization problem with quaternions and use gradient descent algorithm (GD) to find optimal orientation sequences.
-            Subsequently, I utilize the optimal orientation to construct panoramic images by stitching images over time.<br>
+            Formulated an optimization problem with quaternions and used gradient descent (GD) to find optimal orientation sequences.
+            Subsequently, I used the optimal orientations to construct panoramic images by stitching images over time.<br>
           </p>
         </td>
       </tr>
@@ -340,7 +340,7 @@
     <tr>
       <td style="padding:20px;width:25%;vertical-align:middle; text-align: center;">
         <div class="one" style="display: flex; justify-content: center; align-items: center">
-          <img src="images/XPBD_thinshell_R2S.gif" width="120%" alt="Real-to-sim deformable thin-shell residual learning demo" loading="lazy" decoding="async">
+          <img src="images/XPBD_thinshell_R2S.gif" width="100%" alt="Real-to-sim deformable thin-shell residual learning demo" loading="lazy" decoding="async">
         </div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
@@ -353,7 +353,7 @@
         <!-- <a href="https://github.com/fefei69/XPBD-Simulation">code</a> -->
         <p>
           Employed Graph Neural Networks (GNNs) to capture the positional residuals between the XPBD simulation and the observed real soft-body. 
-          The learned residual model predicts the positional residuals and compensate the sim-to-real gap, enabling more accurate state estimations of future deformations. Green points are the real point cloud of a thin-shell. The grey mesh is the XPBD simulation compensate with learned residual.
+          The learned residual model predicts the positional residuals and compensates for the sim-to-real gap, enabling more accurate state estimations of future deformations. Green points are the real point cloud of a thin-shell. The grey mesh is the XPBD simulation compensated with the learned residual.
           <br>
         </p>
       </td>
@@ -363,8 +363,8 @@
     <tr>
       <td style="padding:20px;width:25%;vertical-align:middle; text-align: center;">
         <div class="one" style="display: flex; justify-content: center; align-items: center; gap: 3px;">
-          <img src="images/pybullet_ar.png" width="60%" height="60%" style="transform: scaleX(-1);" alt="PyBullet Panda arm pose estimation scene" loading="lazy" decoding="async">
-          <img src="images/projection1.png" width="60%" height="60%" alt="Projected robotic arm pose estimation output" loading="lazy" decoding="async">
+          <img src="images/pybullet_ar.png" width="49%" style="transform: scaleX(-1);" alt="PyBullet Panda arm pose estimation scene" loading="lazy" decoding="async">
+          <img src="images/projection1.png" width="49%" alt="Projected robotic arm pose estimation output" loading="lazy" decoding="async">
         </div>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
@@ -376,7 +376,7 @@
         /
         <a href="https://github.com/fefei69/Enhancing-Keypoint-Detection-with-Attention-Mechanism">code</a> -->
         <p>
-          Trained a part-based SE(3)-equivariant neural network, to estimate Panda Arm’s pose from point cloud inputs. 
+          Trained a part-based SE(3)-equivariant neural network to estimate Panda Arm’s pose from point cloud inputs. 
           Aimed to enable data-efficient transfer of motion tasks between robotic arms.
           <br>
         </p>
@@ -432,7 +432,7 @@
       <!-- Bicycle hazard detection -->
         <td style="padding:20px;width:25%;vertical-align:middle">
           <div class="one">
-            <img src="images/Demo2.gif" width="160" alt="Cyclist rear-view hazard detection demo" loading="lazy" decoding="async">
+            <img src="images/Demo2.gif" width="100%" alt="Cyclist rear-view hazard detection demo" loading="lazy" decoding="async">
           </div>
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
@@ -442,8 +442,8 @@
           <br>
           <a href="https://github.com/fefei69/Vision-based-Bicycle-Rearview-Hazard-Warning-System">code</a>
           <p>
-            A Visual hazard detection system for cyclist safety. 
-            Integrated Yolov4-tiny and DeepSort to track vehicles behind and predict potential hazards for cyclists. <br>
+            A visual hazard detection system for cyclist safety. 
+            Integrated YOLOv4-tiny and DeepSort to track vehicles behind and predict potential hazards for cyclists. <br>
           </p>
         </td>
       </tr>
